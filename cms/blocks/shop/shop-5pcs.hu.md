@@ -15,7 +15,7 @@ components:
     button: Vásárlás
     product: "5983114002592"
     # t-ext: Válassza ki a kívánt mennyiséget!
-    subhead: "A 10 db-os csomag ára: €99"
+    subhead: "A 10 db-os csomag ára: €105"
   # - t-ype: article
     # title: Szeptember az IC tudatosság hónapja
     # anchor: september
@@ -41,8 +41,7 @@ components:
         text: |-
           #### SZÁLLÍTÁSI DÍJAK
 
-          * Európai országok, USA, Ukrajna: €9.50
-          * Többi ország: €10.00
+          * Egy csomag (10 adapter): €10.00
 
           A küldemény ajánlott elsőbbségi levélként kerül feladásra 
         subhead: ""

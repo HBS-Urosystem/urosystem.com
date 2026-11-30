@@ -25,8 +25,7 @@ components:
          * E-mail: [marketing@dawamedical.com](mailto:marketing@dawamedical.com)
       2. The shipping costs, according to the customer’s country as follows:
 
-         * EU, USA, Ukraine: €9.50
-         * Other countries: €10.00
+         * 1 pack (10 adapters): €10.00
       3. The estimated delivery time, according to the customer’s country as follows:
 
          * EU countries: 12 days

@@ -26,7 +26,7 @@ components:
         subhead: "Sándor Lovász MD, PhD on the Use of UroDapter®"
         text: "A detailed instructional video on the use of the UroDapter® by Sándor Lovász MD, PhD, Interstitial Cystitis/Bladder Pain Syndrome (IC/BPS) specialist, the inventor of the UroDapter®"
         source: web
-        id: https://new.holyagfajdalom.hu/urosystem_large_files/Urodapter_Dr.Lovasz_Final_JAV.mp4
+        id: https://www.holyagfajdalom.hu/urosystem_large_files/Urodapter_Dr.Lovasz_Final_JAV.mp4
         anchor: lovasz2
       - type: video
         cat: INTERVIEW

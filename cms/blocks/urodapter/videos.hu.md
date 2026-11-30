@@ -23,5 +23,5 @@ components:
         cat: DR. LOVASZ
         subhead: "UroDapter®: Appropriate for Use in all Genders"
         source: web
-        id: https://new.holyagfajdalom.hu/urosystem_large_files/Urodapter_Dr.Lovasz_Final_JAV.mp4
+        id: https://www.holyagfajdalom.hu/urosystem_large_files/Urodapter_Dr.Lovasz_Final_JAV.mp4
 ---

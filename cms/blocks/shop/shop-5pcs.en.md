@@ -21,7 +21,7 @@ components:
     link: /contact
   - type: buy
     title: Buy from our webshop
-    subhead: 10 pcs for €99
+    subhead: 10 pcs for €105
     # t-ext: Choose the desired quantity and buy!
     button: Shop now
     product: "5983114002592"
@@ -49,8 +49,7 @@ components:
         text: |-
           #### SHIPPING COST
 
-          * European countries, USA, Ukraine: €9.50
-          * Other countries: €10.00
+          * 1 pack (10 adapters): €10.00
 
           Sent out by registered priority mail
         subhead: ""
