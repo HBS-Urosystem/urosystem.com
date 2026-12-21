@@ -1,10 +1,47 @@
-# Netlify redirect rules. @sveltejs/adapter-netlify copies this file into the
-# publish directory (build/) at build time: it has to live in the project
-# root — the adapter stops the build if it finds one in static/.
+# Netlify redirect rules: this is the only _redirects file of the project.
+# At build time @sveltejs/adapter-netlify copies it to build/_redirects and
+# overwrites any copy coming from static/, so do not create static/_redirects.
+#
+# "301!" (with the exclamation mark) is required when the site also has a page at
+# the same path: without it Netlify serves the prerendered page (build/shop.html)
+# and ignores the rule. The first matching rule wins, so keep these above /en/*.
+# These rules are for www.urosystem.com only: on www.urodapter.com the /shop rule
+# would redirect to itself endlessly.
 
-/en/shop      https://www.urodapter.com/shop      301
-/hu/shop      https://www.urodapter.com/shop      301
-/shop         https://www.urodapter.com/shop    301
-/en/contact   https://www.urodapter.com/support#contact     301
-/hu/contact   https://www.urodapter.com/support#contact     301
-/contact      https://www.urodapter.com/support#contact     301
+/en/shop      https://www.urodapter.com/shop      301!
+/hu/shop      https://www.urodapter.com/shop      301!
+/shop         https://www.urodapter.com/shop      301!
+/en/contact   https://www.urodapter.com/support#contact     301!
+/hu/contact   https://www.urodapter.com/support#contact     301!
+/contact      https://www.urodapter.com/support#contact     301!
+
+/admin    /admin/index.html
+
+/en       /           301
+/en/*     /:splat     301
+
+/hirlevel  /hu/hirlevel
+
+/blog/events  /events
+/blog/*     https://bladder-blog.netlify.app/blog/:splat 200!
+
+#/b2b/*     https://b2b.urosystem.com/:splat 301!
+
+/ickepzes2022/*     https://urosystem-kepzes.netlify.app/:splat 301!
+/kepzes/*     https://urosystem-kepzes.netlify.app/:splat 301!
+
+/recurring-urinary-tract-infectoins          https://www.urodapter.com
+/icbps          https://www.urodapter.com
+
+/urodapter          https://www.urodapter.com
+/*/urodapter          https://www.urodapter.com
+
+/*/ic-bps          https://www.urodapter.com
+/*/rutis          https://www.urodapter.com
+/*/post-cancer-treatment          https://www.urodapter.com
+/*/bladder-cancer          https://www.urodapter.com
+/*/other-uses-and-indications          https://www.urodapter.com
+
+/urostill          https://www.urosystem.com/hu/urostill
+#/hu/urostill          https://www.urosystem.com/hu/urostill
+#/*/urostill          https://www.urosystem.com/en/development#urostill

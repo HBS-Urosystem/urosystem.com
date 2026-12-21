@@ -25,8 +25,17 @@
     return normalizePathname(pathname) + search + hash
   }
 
+  // Paths that _redirects sends to www.urodapter.com. Client-side navigation never
+  // reaches Netlify, so these need a full page load for the redirect to happen.
+  const redirectedPath = /^\/(?:(?:en|hu)\/)?(?:contact|shop)\/?$/
+
   beforeNavigate(({ to, cancel }) => {
     if (!to) return
+    if (_site === '_us' && redirectedPath.test(to.url.pathname)) {
+      cancel()
+      window.location.href = to.url.href
+      return
+    }
     const target = stripTrailingSlash(to.url.pathname, to.url.search, to.url.hash)
     if (!target) return
     cancel()

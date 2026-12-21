@@ -50,6 +50,7 @@ Use this document as the operational guide for agentic updates.
   - `blocks/`: reusable content blocks/components metadata.
   - `config/`: site/lang/nav/footer configs (`nav_us.md`, `nav_ud.md`, `langs_us.md`, `langs_ud.md`, etc.).
 - `static/`: static assets.
+- `_redirects`: the only Netlify redirect file. The adapter copies it over `build/_redirects`, so a `static/_redirects` would be silently overwritten. A rule for a path that also exists as a prerendered page needs `301!`. `/contact` and `/shop` (also with `/en`, `/hu`) redirect to `www.urodapter.com`; links to them inside the `_us` site are forced to a full page load in `src/routes/+layout.svelte` (`redirectedPath`), so keep the two lists in sync.
 - `build/`: generated build output.
 
 ## CMS and Routing Conventions
