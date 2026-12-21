@@ -338,7 +338,7 @@ components:
       Amennyiben a Látogató vagy Felhasználó úgy véli, hogy az adatkezelés nem megfelelő módon, vagy jogellenesen történik, jogában áll a Weblapon található címre emailt küldve felvenni az Adatkezelővel a kapcsolatos.
 
 
-      A személyes adatok kezelésével való panaszokkal a Nemzeti Adatvédelmi és Információszabadsági Hatóság (NAIH) szervezetével lehet fordulni. A NAIH címe a következő: 1125 Budapest, Szilágyi Erzsébet Fasor 22/c; 1530 Budapest, Postafiók 5.
+      A személyes adatok kezelésével való panaszokkal a Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH) szervezetével lehet fordulni. A NAIH címe a következő: 1125 Budapest, Szilágyi Erzsébet Fasor 22/c; 1530 Budapest, Postafiók 5.
 
 
       A Látogatók, Felhasználók jogaikat peres úton is érvényesíthetik. Az ily módon érvényesített jogorvoslat a kijelölt bíróság hatáskörébe tartozik, a keresetet a Látogató lakhelyének megfelelő illetékes bírósághoz kell benyújtani. További információkat a magyarországi bíróságokról az alábbi weblapon talál: <https://birosag.hu/torvenyszekek>. 
